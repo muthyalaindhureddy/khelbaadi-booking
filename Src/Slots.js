@@ -1,8 +1,5 @@
-// Booking slot rules
-// Task 2: Vijay Nagar Saturday availability
-
 function getSlots(day, openingHour = 6, closingHour = 23) {
-  if (day === "Saturday") {
+  if (day === "Friday" || day === "Saturday") {
     closingHour = 24;
   }
 
