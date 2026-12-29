@@ -1,1 +1,8 @@
-
+{
+  "name": "khelbaadi-booking",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node tests/booking.test.js"
+  }
+}
